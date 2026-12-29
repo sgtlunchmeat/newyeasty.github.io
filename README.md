@@ -1,2 +1,2 @@
-# newyeasty.github.io
-New Yeasty Chronicle
+# sgtlunchmeat.github.io
+Landing page for Wybertsling Manor projects
